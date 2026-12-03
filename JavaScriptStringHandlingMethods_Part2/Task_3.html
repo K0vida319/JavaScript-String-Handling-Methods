@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <title></title>
+</head>
+<body class="m-4 p-3">
+    <input type="text" id="mail" placeholder="Enter Your E-Mail" class="p-1 ps-3 form-control w-75">
+    <button class="btn btn-warning mt-2" onclick="f1()">Validate</button>
+    <p></p>
+    <script>
+        function f1()
+        {
+            var email = document.getElementById("mail").value;
+            if(email.includes('@'))
+                document.querySelector("p").innerHTML = "Valid Email".fontcolor("green");
+            else
+                document.querySelector("p").innerHTML = "Invalid Email".fontcolor("red");
+        }
+</script>
+</body>
+</html>
